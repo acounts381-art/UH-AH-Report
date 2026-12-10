@@ -1,0 +1,6 @@
+{
+  "appId": "com.dsr.tracker",
+  "appName": "DSR Tracker",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
